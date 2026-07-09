@@ -1,0 +1,36 @@
+{
+  "det": {
+    "used_rounds": 9,
+    "tree_count": 9,
+    "node_count": 275
+  },
+  "size": {
+    "used_rounds": 69,
+    "tree_count": 483,
+    "node_count": 10249
+  },
+  "depth": {
+    "used_rounds": 47,
+    "tree_count": 141,
+    "node_count": 3523
+  },
+  "det_threshold": 0.267,
+  "feature_count": 8,
+  "model_dir": "D:\\Study\\ResearchProject\\26_04_16\\电子皮肤单片机项目\\项目XGBoost算法Python源码\\outputs\\training_runs\\xgb_mcu_sigwin",
+  "output_dir": "D:\\Study\\ResearchProject\\26_04_16\\电子皮肤单片机项目\\项目XGBoost算法Python源码\\outputs\\mcu_export\\xgb_mcu_sigwin\\weights_c",
+  "feature_columns": [
+    "raw_max_mean",
+    "center_mean_center",
+    "border_mean_center",
+    "center_border_contrast_center",
+    "center_border_contrast_last",
+    "hotspot_radius_max",
+    "second_moment_spread_max",
+    "rise_time_to_peak"
+  ],
+  "source_files": [
+    "xgb_weights.h",
+    "xgb_weights.c"
+  ],
+  "note": "Tree counts are trimmed by best_iteration for early-stopped XGBoost models."
+}
